@@ -3,7 +3,7 @@
 # Picters Kernel · Xiaomi 17 series
 
 Custom kernel for **Xiaomi 17, 17 Pro, 17 Pro Max and 17 Ultra** on **SM8850**.
-Built on [Kokuban's kernel](https://github.com/YuzakiKokuban/android_kernel_xiaomi_sm8850), with BakaSU and additional USB drivers.
+Built on [Kokuban's kernel](https://github.com/YuzakiKokuban/android_kernel_xiaomi_sm8850), with BakaSU, SuSFS and additional USB drivers.
 
 - External Wi-Fi: Realtek RTL8812AU, RTL8812BU, RTL8814AU and RTL8188EUS; monitor mode and packet injection.
 - Extra drivers: USB Ethernet, USB serial, CAN and DVB / SDR.

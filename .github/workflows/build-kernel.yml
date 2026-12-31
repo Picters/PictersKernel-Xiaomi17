@@ -16,5 +16,5 @@ jobs:
       branch: ${{ github.ref_name }}
       ksu_variant: bakasu
       do_release: false
-      apply_susfs: false
+      apply_susfs: true
       apply_bbg: false
